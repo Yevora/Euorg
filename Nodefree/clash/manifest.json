@@ -1,0 +1,95 @@
+{
+  "updated_at": "2026-12-01 18:13:53",
+  "updated_at_cst": "2026-12-01 18:13:53",
+  "total": 800,
+  "countries": {
+    "其它": 306,
+    "US 美国": 154,
+    "SG 新加坡": 76,
+    "JP 日本": 44,
+    "HK 香港": 40,
+    "UK 英国": 40,
+    "KR 韩国": 25,
+    "NL 荷兰": 23,
+    "CA 加拿大": 23,
+    "DE 德国": 21,
+    "FR 法国": 17,
+    "RU 俄罗斯": 11,
+    "TW 台湾": 9,
+    "TR 土耳其": 4,
+    "IN 印度": 3,
+    "BR 巴西": 3,
+    "AU 澳大利亚": 1
+  },
+  "subscription_url": "https://clash.fastkj.eu.org/clash/all.yaml",
+  "v2ray_url": "https://clash.fastkj.eu.org/clash/v2ray.txt",
+  "files": [
+    "all.yaml",
+    "v2ray.txt"
+  ],
+  "sources": [
+    {
+      "name": "dongchengjie-airport",
+      "url": "https://fastly.jsdelivr.net/gh/dongchengjie/airport@main/subs/merged/tested_within.yaml",
+      "ok": true,
+      "count": 200,
+      "error": ""
+    },
+    {
+      "name": "Barabama-clashmeta",
+      "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.yaml",
+      "ok": true,
+      "count": 129,
+      "error": ""
+    },
+    {
+      "name": "ermaozi-clash",
+      "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
+      "ok": true,
+      "count": 158,
+      "error": ""
+    },
+    {
+      "name": "ermaozi-v2ray",
+      "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
+      "ok": true,
+      "count": 30,
+      "error": ""
+    },
+    {
+      "name": "AutoMergePublicNodes",
+      "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
+      "ok": true,
+      "count": 35,
+      "error": ""
+    },
+    {
+      "name": "ripaojiedian-clash",
+      "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
+      "ok": true,
+      "count": 16,
+      "error": ""
+    },
+    {
+      "name": "ripaojiedian-sub",
+      "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
+      "ok": true,
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "V2RayAggregator",
+      "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_yaml.yml",
+      "ok": true,
+      "count": 147,
+      "error": ""
+    },
+    {
+      "name": "anaer-Sub",
+      "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
+      "ok": true,
+      "count": 85,
+      "error": ""
+    }
+  ]
+}
