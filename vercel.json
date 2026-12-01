@@ -1,0 +1,1 @@
+{"headers":[{"headers":[{"key":"Cache-Control","value":"public, max-age=0, must-revalidate"}],"source":"/clash/(.*)"}],"rewrites":[{"destination":"/Nodefree/clash/:path*","source":"/clash/:path*"},{"destination":"/Nodefree/","source":"/"}]}
